@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&family=Roboto&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Roboto", sans-serif;
+    --font-roboto: "Roboto", sans-serif;
+    --font-dancing-script: "Dancing Script", cursive;
+
+    /* colors added */
+    --color-custom-powder-light: #F1ECE6;
+    --color-custom-powder: #D8C2BE;
+    --color-custom-blue: #1F4470;
+    --color-custom-blue-light: #4A7AB0;
+    --color-custom-red: #6E2A40;
+}
+
+@layer components {
+    .btn-default {
+        @apply py-2 px-4 font-semibold rounded-xl bg-custom-blue text-custom-powder-light hover:bg-custom-blue-light;
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.0"
+  },
+  "scripts": {
+    "tailwind:dev": "npx @tailwindcss/cli -i static/src/main.css -o static/css/tailwind_output.css --watch",
+    "tailwind:build": "npx @tailwindcss/cli -i static/src/main.css -o static/css/tailwind_output.css --minify"
+  }
+}
