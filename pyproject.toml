@@ -1,0 +1,18 @@
+[project]
+name = "django-party"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Leigh Michael Forrest", email = "leigh@gripweedconsulting.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "django==6.0.5",
+]
+
+[project.scripts]
+django-party = "django_party:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
